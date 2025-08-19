@@ -1,0 +1,7 @@
+Django==5.0
+djangorestframework
+pymupdf
+python-docx
+dateparser
+sentence-transformers
+scikit-learn
